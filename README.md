@@ -87,7 +87,7 @@ The Library Management System is designed using a **normalized relational databa
 | **Issued_Table** | Records every book issued to a library member. |
 | **Returned_Status** | Tracks returned books and their return dates. |
 
-These interconnected tables create a structured database that supports accurate transaction management, efficient querying, and reliable reporting across all library operations. :contentReference[oaicite:2]{index=2}
+These interconnected tables create a structured database that supports accurate transaction management, efficient querying, and reliable reporting across all library operations. 
 
 ---
 
