@@ -210,3 +210,197 @@ This project showcases practical knowledge of:
 **Status:** ✅ Completed
 
 This project was developed for learning, portfolio development, and demonstrating practical SQL skills through a business-oriented library management database.
+
+
+# 📊 Dataset Description
+
+The project uses a structured relational dataset designed to simulate the daily operations of a library. The data is distributed across six interconnected tables, where each table represents a distinct business entity within the library management process.
+
+| Dataset | Description |
+|----------|-------------|
+| **Branch.csv** | Stores branch information, including branch ID, manager ID, address, and contact number. |
+| **Employees.csv** | Contains employee records, job positions, salaries, and assigned branches. |
+| **Books.csv** | Stores book details such as ISBN, title, category, rental price, availability status, author, and publisher. |
+| **Members.csv** | Contains registered member information, including address and registration date. |
+| **Issued_status.csv** | Records every book issued to members along with issue dates and employee details. |
+| **Return_status.csv** | Maintains information about returned books and their return dates. |
+
+The datasets are linked through primary and foreign key relationships, enabling efficient transaction processing and business analysis.
+
+---
+
+# 📑 Table Description
+
+## 📍 Branch
+
+Stores information about every library branch.
+
+| Column | Description |
+|--------|-------------|
+| branch_id | Unique branch identifier |
+| manager_id | Branch manager ID |
+| branch_address | Branch location |
+| contact_no | Contact number |
+
+---
+
+## 👨‍💼 Employees
+
+Stores employee details.
+
+| Column | Description |
+|--------|-------------|
+| emp_id | Employee ID |
+| emp_name | Employee Name |
+| position | Employee Designation |
+| salary | Monthly Salary |
+| branch_id | Assigned Branch |
+
+---
+
+## 📚 Books
+
+Stores information about books available in the library.
+
+| Column | Description |
+|--------|-------------|
+| isbn | Unique Book ISBN |
+| book_title | Book Title |
+| category | Book Category |
+| rental_price | Rental Charge |
+| status | Availability Status |
+| author | Author Name |
+| publisher | Publisher |
+
+---
+
+## 👥 Members
+
+Stores member registration details.
+
+| Column | Description |
+|--------|-------------|
+| member_id | Member ID |
+| member_name | Member Name |
+| member_address | Residential Address |
+| reg_date | Registration Date |
+
+---
+
+## 📖 Issued_Table
+
+Stores information whenever a member issues a book.
+
+| Column | Description |
+|--------|-------------|
+| issued_id | Issue Transaction ID |
+| issued_member_id | Member ID |
+| issued_book_isbn | Issued Book ISBN |
+| issued_emp_id | Employee ID |
+| issued_date | Date of Issue |
+
+---
+
+## 🔄 Returned_Status
+
+Stores book return transactions.
+
+| Column | Description |
+|--------|-------------|
+| return_id | Return Transaction ID |
+| issued_id | Linked Issue ID |
+| return_date | Book Return Date |
+
+---
+
+# 💡 SQL Concepts Demonstrated
+
+This project demonstrates practical implementation of various SQL concepts commonly used in relational database management and business analytics.
+
+### Database Design
+
+- CREATE TABLE
+- Primary Key
+- Foreign Key
+- Relational Database Design
+- Data Validation
+
+---
+
+### Data Retrieval
+
+- SELECT
+- WHERE
+- ORDER BY
+- BETWEEN
+- LIKE
+- DISTINCT
+
+---
+
+### Aggregate Functions
+
+- COUNT()
+- AVG()
+- SUM()
+- ROUND()
+- MAX()
+
+---
+
+### SQL Clauses
+
+- GROUP BY
+- HAVING
+- ORDER BY
+
+---
+
+### Joins
+
+- INNER JOIN
+- Multi-table JOIN
+
+---
+
+### Advanced SQL
+
+- Subqueries
+- Nested Queries
+- Aggregate Analysis
+- Business-Oriented SQL Problems
+
+---
+
+# 📈 SQL Analysis Overview
+
+The SQL analysis has been divided into three levels of complexity.
+
+## 🟢 Basic SQL Queries
+
+The basic section focuses on retrieving, filtering, and sorting data.
+
+Examples include:
+
+- Retrieving all books
+- Listing registered members
+- Filtering books by category
+- Finding available books
+- Displaying employees by branch
+- Salary-based filtering
+- Date filtering
+- Pattern matching using LIKE
+- Sorting records
+- Range filtering using BETWEEN
+
+These queries strengthen the fundamentals of SQL data retrieval and filtering. :contentReference[oaicite:1]{index=1}
+
+---
+
+## 🟡 Intermediate SQL Queries
+
+The intermediate section introduces business-oriented analysis using multiple tables and aggregate functions.
+
+Examples include:
+
+- Books issued by
